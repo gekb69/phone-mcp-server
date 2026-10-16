@@ -1,13 +1,15 @@
-# UltraAgent Phone MCP Server
+# Phone MCP Server
 
-MCP Server للاتصال وإرسال الرسائل لأي رقم في العالم.
+MCP server for SMS and voice calls via Vonage.
 
-## الأدوات المتاحة:
-- `send_sms` — إرسال SMS لأي رقم (عراقي أو غيره)
-- `make_call` — الاتصال بأي رقم مع رسالة صوتية
-- `check_balance` — فحص الرصيد
+## Tools
 
-## النشر:
+- `send_sms` — send SMS to any number
+- `make_call` — place a call with a voice message
+- `check_balance` — check account balance
+
+## Deploy
+
 ```bash
 npm install
 wrangler secret put VONAGE_API_KEY
